@@ -7,7 +7,9 @@ Welcome to the SplitWiser wiki!
 * _delete(userNumber)_
 ## Events
 * _create(eventName, userNumber)_
-* _get(eventName)_
-* _addDetails(eventName, participants, paidBy, amount)_
+* _getDetails(eventId)_
+* _addDetails(eventId, participants, paidBy, amount)_
+* _getEventsFor(userNumber)_
+
 
 
