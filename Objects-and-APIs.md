@@ -1,7 +1,5 @@
 Welcome to the SplitWiser wiki!
 
-# Objects and APIs
-
 ## Users
 * _create(userName, userNumber, profilePic)_
 * _get(userNumber)_
